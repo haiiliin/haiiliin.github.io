@@ -53,7 +53,7 @@ cv:
         location: Hong Kong, China
         highlights:
           - "Thesis: Multiscale Modelling of Granular Soils with Inherent and
-            Induced Fabric Anisotropy"
+            Stress-Induced Fabric Anisotropy"
           - "Advisor: Prof. Zhen-Yu Yin"
     Projects:
       - name: "https://github.com/haiiliin/abqpy"
